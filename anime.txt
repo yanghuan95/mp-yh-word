@@ -10,3 +10,9 @@
 银魂|2006|57041|9|-367|368-369
 银魂|2006|57041|10|-369|370-370
 银魂|2006|57041|11|-370|371-371
+
+
+# Re: S04
+Re.Zero.kara.Hajimeru.Isekai.Seikatsu.S04(?=.*ADWeb) => Re.Zero.kara.Hajimeru.Isekai.Seikatsu.S01 && S01 <> 202X >> EP+66
+(?<=ANi.*?)Re：從零開始的異世界生活 第四季 => Re.Zero.kara.Hajimeru.Isekai.Seikatsu.S01 && S01 <> 1080P >> EP+66
+(?<=ANi.*?)Re：从零开始的异世界生活 第四季 => Re.Zero.kara.Hajimeru.Isekai.Seikatsu.S01 && S01 <> 1080P >> EP+66
